@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
 </head>
 <body>
   <div class="topbar"><div class="shell topbar-inner"><span>Атырау · рынок Дина · бутик №24</span><a href="tel:+77781754241">+7 778 175 42 41</a></div></div>
@@ -42,6 +43,9 @@
 
   <a class="whatsapp" href="https://wa.me/77781754241" aria-label="Написать в WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8c-.5 2 2.5 5.5 4.5 5l1-1.5 2 1c-.5 2-2 2.5-4 1.5C10 13 8 11 7.5 9.5 7 7.5 8.5 6 9 6Z"/></svg></a>
   <div class="toast" id="toast">Товар добавлен в корзину</div>
+  <button id="adminOpen" class="icon-btn" style="position:fixed;right:18px;bottom:82px;display:none" aria-label="Админка" title="Админка">⚙</button>
+  <script>try{if(localStorage.getItem('ms_owner')||localStorage.getItem('ms_gh')||localStorage.getItem('ms_fa'))document.getElementById('adminOpen').style.display=''}catch(e){}</script>
   <script src="script.js"></script>
+  <script src="admin.js"></script>
 </body>
 </html>
